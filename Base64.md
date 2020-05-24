@@ -22,6 +22,9 @@ https://www.base64decode.org/
 Java 8 finalmente ha agregado capacidades de Base64 a la API estándar, a través de la clase de utilidad java.util.Base64.
 
 Ejemplo de codificación:
+> Base64.getEncoder().encodeToString(string.getBytes());
+Ejemplo de decodificación:
+> Base64.getDecoder().decode(stringCodificado);
 
 Fuentes:
 https://es.wikipedia.org/wiki/Base64
