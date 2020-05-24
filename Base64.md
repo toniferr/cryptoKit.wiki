@@ -20,6 +20,8 @@ https://www.base64decode.org/
 
 ### Base64 en java
 Con Java **8** finalmente se han agregado capacidades de Base64 a la API estándar, a través de la clase de utilidad java.util.Base64.
+El provider Bouncy Castle también incluye la utilidad a través de org.bouncycastle.util.encoders.Base64.
+En criptoKit se puede codificar/decodificar con ambas librerías.
 
 Ejemplo de codificación:
 > Base64.getEncoder().encodeToString(string.getBytes());
