@@ -12,10 +12,6 @@ Según un generador online de hash SHA-1 (SHA-1 es una de las funciones hash má
 * MD5 (es un algoritmo de reducción criptográfico de 128 bits. Su cifrado es representado típicamente como un número de 32 símbolos hexadecimales)
 * SHA1 (produce una salida resumen de 160 bits (20 bytes) de un mensaje que puede tener un tamaño máximo de 2^64 bits, y se basa en principios similares a los algoritmos de resumen de mensaje MD4 y MD5)
 
-### Codificadores online
-http://www.sha1-online.com/
-
-
 ### Fuentes
 https://es.wikipedia.org/wiki/Funci%C3%B3n_hash
 https://www.genbeta.com/desarrollo/que-son-y-para-que-sirven-los-hash-funciones-de-resumen-y-firmas-digitales
