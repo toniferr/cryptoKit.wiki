@@ -14,7 +14,6 @@ Según un generador online de hash SHA-1 (SHA-1 es una de las funciones hash má
 
 ### Codificadores online
 http://www.sha1-online.com/
-MD5: https://www.md5hashgenerator.com/
 
 
 ### Fuentes
