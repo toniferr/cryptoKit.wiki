@@ -25,6 +25,7 @@ En criptoKit se puede codificar/decodificar con ambas librerías.
 
 Ejemplo de codificación con la API estándar:
 > Base64.getEncoder().encodeToString(string.getBytes());
+
 Ejemplo de decodificación con la API estándar:
 > Base64.getDecoder().decode(stringCodificado);
 
