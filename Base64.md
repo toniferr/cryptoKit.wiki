@@ -14,10 +14,6 @@ _dGhlIG1pbmQsIHRoYXQgYnkgYSBwZXJzZXZlcmFuY2Ugb2YgZGVsaWdodCBpbiB0aGUgY29udGlu_
 _dWVkIGFuZCBpbmRlZmF0aWdhYmxlIGdlbmVyYXRpb24gb2Yga25vd2xlZGdlLCBleGNlZWRzIHRo_
 _ZSBzaG9ydCB2ZWhlbWVuY2Ugb2YgYW55IGNhcm5hbCBwbGVhc3VyZS4=_
 
-### Codificador/Decodificador online
-https://www.base64encode.org/
-https://www.base64decode.org/
-
 ### Base64 en java
 Con Java **8** finalmente se han agregado capacidades de Base64 a la API estándar, a través de la clase de utilidad java.util.Base64.
 El provider Bouncy Castle también incluye la utilidad a través de org.bouncycastle.util.encoders.Base64.
