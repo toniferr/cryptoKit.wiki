@@ -31,3 +31,4 @@ En cryptoKit se usan:
 ### Fuentes
 https://es.wikipedia.org/wiki/Cifrado_(criptograf%C3%ADa)
 https://www.redeszone.net/2010/11/04/criptografia-algoritmos-de-cifrado-de-clave-simetrica/
+https://es.wikipedia.org/wiki/Modos_de_operaci%C3%B3n_de_una_unidad_de_cifrado_por_bloques
