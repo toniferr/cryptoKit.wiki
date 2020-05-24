@@ -23,9 +23,9 @@ Con Java **8** finalmente se han agregado capacidades de Base64 a la API estánd
 El provider Bouncy Castle también incluye la utilidad a través de org.bouncycastle.util.encoders.Base64.
 En criptoKit se puede codificar/decodificar con ambas librerías.
 
-Ejemplo de codificación:
+Ejemplo de codificación con la API estándar:
 > Base64.getEncoder().encodeToString(string.getBytes());
-Ejemplo de decodificación:
+Ejemplo de decodificación con la API estándar:
 > Base64.getDecoder().decode(stringCodificado);
 
 ### Fuentes
