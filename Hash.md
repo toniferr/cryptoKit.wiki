@@ -1,0 +1,20 @@
+A las funciones hash también se les llama funciones resumen o funciones digest.
+Tiene como entrada un conjunto de elementos, que suelen ser cadenas, y los convierte en un rango de salida finito, normalmente cadenas de longitud fija. La idea básica de un valor hash es que sirva como una representación compacta de la cadena de entrada. Por esta razón se dice que estas funciones resumen datos del conjunto dominio.
+
+Este sistema de criptografía usa algoritmos que aseguran que con la respuesta (o hash) nunca se podrá saber cuales han sido los datos insertados, lo que indica que es una función unidireccional. Sabiendo que se puede generar cualquier resumen a partir de cualquier dato nos podemos preguntar si se podrían repetir estos resúmenes (hash) y la respuesta es que teóricamente si, podría haber colisiones, ya que no es fácil tener una función hash perfecta (que consiga que no se repita la respuesta), pero esto no supone un problema, ya que si se consiguieran (con un buen algoritmo) dos hash iguales los contenidos serían totalmente distintos.
+
+Ejemplo de 
+Según un generador online de hash SHA-1 (SHA-1 es una de las funciones hash más ampliamente utilizadas en la informática, junto con MD 5 y SHA-2) el hash de brian es: _760e7dab2836853c63805033e514668301fa9c47_. En cambio el hash SHA-1 para “brain” (cerebro), siempre según el generador online de hash SHA-1, es _8b9248a4e0b64bbccf82e7723a3734279bf9bbc4_. Como puedes ver, estas dos series son muy diferentes, a pesar de que la diferencia entre el nombre “Brian” y la palabra “brain”, radica en la disposición de dos vocales consecutivas (‘ia’ y ‘ai’, respectivamente). 
+
+
+### Tipos de algoritmos Hash implementados en criptoKit:
+* MD5
+* SHA1
+
+
+
+
+### Fuentes
+https://es.wikipedia.org/wiki/Funci%C3%B3n_hash
+https://www.genbeta.com/desarrollo/que-son-y-para-que-sirven-los-hash-funciones-de-resumen-y-firmas-digitales
+https://latam.kaspersky.com/blog/que-es-un-hash-y-como-funciona/2806/
