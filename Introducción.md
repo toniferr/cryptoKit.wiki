@@ -5,7 +5,7 @@ En CryptoKit se utiliza tanto la API JCA (Java Cryptographics Architecture) de j
 ## JCA
 JCA parte de la distribución estándar de la JVM (máquina virtual de Java) que reemplaza (y amplia) al API JCE (Java Cryptographic Extensions)
 
-Ofrece un API (application programming interface) que permite:
+Ofrece un API que permite:
 * generación de claves (claves secretas y pares de claves pública y privada)
 * cifrado simétrico (DES, 3DES, IDEA, etc)
 * cifrado asimétrico (RSA, DSA, Diffie-Hellman, ElGamal...)
