@@ -27,6 +27,7 @@ La forma en que se gestionan estos bloques de mensaje, se denomina «modo de cif
 En cryptoKit se usan:
 * **ECB** (electronic codebook): Es el método más simple de modo de cifrado, en el cual el mensaje es dividido en bloques, cada uno de los cuales es cifrado de manera separada. La desventaja de este método es que bloques idénticos de mensaje sin cifrar producirán idénticos textos cifrados.
 * **CBC** (Cipher-block chaining): a cada bloque de texto plano se le aplica la operación XOR con el bloque cifrado anterior antes de ser cifrado. De esta forma, cada bloque de texto cifrado depende de todo el texto en claro procesado hasta este punto. Como no se dispone de un texto cifrado con el que combinar el primer bloque, se usa un vector de inicialización IV (número aleatorio que puede ser públicamente conocido). La desventaja es que el cifrado es de forma secuencial y por tanto no puede ser paralelizado.
+* **GCM** (Galois/Counter Mode): un esquema AEAD basado en nonce que combina el cifrado en modo CTR y una función hash universal basada en GF (2128).
 
 ### Fuentes
 https://es.wikipedia.org/wiki/Cifrado_(criptograf%C3%ADa)
