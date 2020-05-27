@@ -23,15 +23,18 @@ Este algoritmo es el más conocido entre los usuarios de routers, ya que WPA ope
 
 A diferencia de la mayoría de cifradores de bloques, AES tiene una descripción matemática muy ordenada. Recordemos que AES es usado en los cifrados wireless de los routers de los hogares como método de cifrado (no clave) ya que en los routers podemos usar una clave estática o una dinámica mediante un servidor Radius. AES también es usado por OpenSSL y por supuesto en OpenVPN (ya que usa las librerías OpenSSL) e IPSec.
 
-La forma en que se gestionan estos bloques de mensaje, se denomina «modo de cifrado». 
+* ### BLOWFISH(Advanced Encryption Standard)
+
+Blowfish usa bloques de 64 bits y claves que van desde los 32 bits hasta 448 bits. Es un codificador de 16 rondas Feistel.
+
+### Modos de cifrado de los algoritmos simétricos
+
+La forma en que se gestionan los bloques de mensaje, se denomina «modo de cifrado». 
 En cryptoKit se usan:
 * **ECB** (electronic codebook): Es el método más simple de modo de cifrado, en el cual el mensaje es dividido en bloques, cada uno de los cuales es cifrado de manera separada. La desventaja de este método es que bloques idénticos de mensaje sin cifrar producirán idénticos textos cifrados.
 * **CBC** (Cipher-block chaining): a cada bloque de texto plano se le aplica la operación XOR con el bloque cifrado anterior antes de ser cifrado. De esta forma, cada bloque de texto cifrado depende de todo el texto en claro procesado hasta este punto. Como no se dispone de un texto cifrado con el que combinar el primer bloque, se usa un vector de inicialización IV (número aleatorio que puede ser públicamente conocido). La desventaja es que el cifrado es de forma secuencial y por tanto no puede ser paralelizado.
 * **GCM** (Galois/Counter Mode): un esquema AEAD basado en nonce que combina el cifrado en modo CTR y una función hash universal basada en GF (2128).
 
-* ### BLOWFISH(Advanced Encryption Standard)
-
-Blowfish usa bloques de 64 bits y claves que van desde los 32 bits hasta 448 bits. Es un codificador de 16 rondas Feistel.
 
 ### Fuentes
 https://es.wikipedia.org/wiki/Cifrado_(criptograf%C3%ADa)
