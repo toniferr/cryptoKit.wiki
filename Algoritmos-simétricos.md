@@ -6,17 +6,6 @@ En esquemas de clave simétrica, las claves de cifrado y descifrado son las mism
 DES es un algoritmo de cifrado por bloques, donde se toma un texto en claro de longitud fija de bits y se transforma mediante una serie de operaciones en otro texto cifrado de la misma longitud. El tamaño del bloque de DES es de 64 bits, y la longitud de clave también es de 64 bits, aunque en realidad solo son 56 bits los que pertenecen a la clave ya que los otros 8 bits son de comprobación de paridad, y se descartan.
 Actualmente este algoritmo está completamente roto, y no se recomienda su uso.
 
-**Ventajas:**
-
-* Es uno de los sistemas más empleados y extendidos, por tanto es de los más probados, pero no es seguro.
-* Implementación sencilla e implementación rápida.
-
-**Inconvenientes:**
-
-* No se permite una clave de longitud variable, es decir, no se puede aumentar para tener una mayor seguridad.
-* Es vulnerable al criptoanálisis diferencial, aunque solo es un ataque teórico.
-* La longitud de clave de 56 bits es demasiado corta, y por tanto vulnerable. Actualmente DES ya no es un estándar, debido a que en 1999 fue roto.
-
 * ### AES (Advanced Encryption Standard)
 
 Este algoritmo es el más conocido entre los usuarios de routers, ya que WPA opera con AES como método de cifrado. Este cifrado puede implementar tanto en sistemas hardware como en software. El sistema criptográfico AES opera con bloques de tamaño fijo de 128 bits y claves de longitudes variable, hay AES de 128bits, de 192 bits y de 256 bits.
